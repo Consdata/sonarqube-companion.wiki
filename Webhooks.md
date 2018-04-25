@@ -39,4 +39,16 @@ example:
 
 ## Callbacks
 ### JSONCallback
+
+| Parameter  | Values | Description 
+| ------------- | ------------- | ------------- | 
+|  type | JSON | Action type |
+| body  | responsee map |  |
+
 ### PostCallback
+
+| Parameter  | Values | Description 
+| ------------- | ------------- | ------------- | 
+|  type | POST | Action type |
+| body  | responses map |  |
+| url | url address | |
