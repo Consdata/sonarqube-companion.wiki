@@ -26,14 +26,14 @@ example:
 
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
-|  type | CRON | Action type |
+|  type | CRON | Trigger type |
 | definition  | cron rule |  |
 
 ### RestTrigger
 
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
-|  type | REST | Action type |
+|  type | REST | Trigger type |
 | method  | POST, GET |  |
 | endpoint | endpoint address | |
 
@@ -42,13 +42,13 @@ example:
 
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
-|  type | JSON | Action type |
+|  type | JSON | Callback type |
 | body  | responsee map |  |
 
 ### PostCallback
 
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
-|  type | POST | Action type |
+|  type | POST | Callback type |
 | body  | responses map |  |
 | url | url address | |
