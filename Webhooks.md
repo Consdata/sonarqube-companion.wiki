@@ -4,9 +4,9 @@
 
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
-|  type | NO_IMPROVEMENT | |
-| period  | DAILY | |
-| severity | blockers, crticals, majors, minors, infos |
+|  type | NO_IMPROVEMENT | Action type |
+| period  | DAILY |  |
+| severity | blockers, crticals, majors, minors, infos | |
 
 example:
 ```json
