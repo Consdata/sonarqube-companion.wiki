@@ -11,14 +11,14 @@
 example:
 ```json
 {
-                  "type": "NO_IMPROVEMENT",
-                  "period": "DAILY",
-                  "severity": [
-                    "blockers",
-                    "criticals",
-                    "majors"
-                  ]
-                }
+    "type": "NO_IMPROVEMENT",
+    "period": "DAILY",
+    "severity": [
+        "blockers",
+        "criticals",
+        "majors"
+    ]
+}
 ```
 
 ## Triggers
