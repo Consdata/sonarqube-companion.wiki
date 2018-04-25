@@ -23,7 +23,19 @@ example:
 
 ## Triggers
 ### CronTrigger
+
+| Parameter  | Values | Description 
+| ------------- | ------------- | ------------- | 
+|  type | CRON | Action type |
+| definition  | cron rule |  |
+
 ### RestTrigger
+
+| Parameter  | Values | Description 
+| ------------- | ------------- | ------------- | 
+|  type | REST | Action type |
+| method  | POST, GET |  |
+| endpoint | endpoint address | |
 
 ## Callbacks
 ### JSONCallback
