@@ -58,7 +58,7 @@ example:
 | body  | responses map | request body |
 | url | url address | call POST on given url |
 
-> Every callback body should define response for every possible action results. 
+> Every callback body should define response for every possible action result. 
 > example:
 > ```json
 > {
