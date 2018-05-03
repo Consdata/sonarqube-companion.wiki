@@ -5,8 +5,8 @@
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
 |  type | NO_IMPROVEMENT | Action type |
-| period  | DAILY |  |
-| severity | blockers, crticals, majors, minors, infos | |
+| period  | DAILY | The period that is taken into account when checking for improvement (DAILY - check only last 24h)|
+| severity | blockers, crticals, majors, minors, infos | The severity that is taken into account when checking for improvement |
 
 example:
 ```json
