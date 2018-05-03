@@ -48,7 +48,7 @@ example:
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
 |  type | JSON | Callback type |
-| body  | responsee map | response body (JSON format) |
+| body  | response map | response body (JSON format) |
 
 ### PostCallback
 
@@ -58,7 +58,7 @@ example:
 | body  | responses map | request body |
 | url | url address | call POST on given url |
 
-
+<aside class="notice"
 Every callback body defines response for every possible action results. 
 example:
 ```json
@@ -72,3 +72,4 @@ example:
 ...
 }
 ```
+<aside>
