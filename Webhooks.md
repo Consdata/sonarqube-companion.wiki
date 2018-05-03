@@ -58,18 +58,17 @@ example:
 | body  | responses map | request body |
 | url | url address | call POST on given url |
 
-<aside class="notice"
-Every callback body defines response for every possible action results. 
-example:
-```json
-{
-...
-"body": {
-    "no_improvement": "{ 'text': 'http://gph.is/1RFg2r3 E, sonar sam sie nie zrobi'}",
-    "improvement": "{ 'text': 'http://gph.is/1a7RlDR Kutos dle tego co poprawił sonarki'}",
-    "clean": "{ 'text': 'https://gph.is/1IH3RW6 Kutos dla zespołu za wyczyszczenie sonarków'}"
-}
-...
-}
-```
-<aside>
+
+> Every callback body defines response for every possible action results. 
+> example:
+> ```json
+> {
+> ...
+> "body": {
+>     "no_improvement": "{ 'text': 'http://gph.is/1RFg2r3 E, sonar sam sie nie zrobi'}",
+>     "improvement": "{ 'text': 'http://gph.is/1a7RlDR Kutos dle tego co poprawił sonarki'}",
+>     "clean": "{ 'text': 'https://gph.is/1IH3RW6 Kutos dla zespołu za wyczyszczenie sonarków'}"
+> }
+> ...
+> }
+> ```
