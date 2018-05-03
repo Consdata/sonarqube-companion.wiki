@@ -9,9 +9,9 @@
 | severity | blockers, crticals, majors, minors, infos | The severity that is taken into account when checking for improvement |
 
 #### Response keys:
-* no_improvement - there was no improvement in given period
-* improvement - there was an improvement in given period
-* clean - no issues at all
+* **no_improvement** - there was no improvement in given period
+* **improvement** - there was an improvement in given period
+* **clean** - no issues at all
 
 example:
 ```json
