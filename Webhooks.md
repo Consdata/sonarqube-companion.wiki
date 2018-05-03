@@ -27,7 +27,7 @@ example:
 | Parameter  | Values | Description 
 | ------------- | ------------- | ------------- | 
 |  type | CRON | Trigger type |
-| definition  | cron rule |  |
+| definition  | cron rule | trigger action in given period (0 0 12 * * * - triggers action at 12:00) |
 
 ### RestTrigger
 
