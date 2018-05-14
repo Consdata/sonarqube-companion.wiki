@@ -1,2 +1,2 @@
-# Widgets
-## RankingWidget
+
+# RankingWidget
