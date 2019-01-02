@@ -1,5 +1,5 @@
 | Endpoint        | 6.4 | 7.4 | comments |
-|---|---|---|
+| --- |:---:| ---:|
 | api/components/search_projects | :heavy_check_mark: | :heavy_check_mark: | internal :warning: |
 | api/issues/search | :heavy_check_mark: | :heavy_check_mark: |
 | api/issues/search?componentKeys | :heavy_check_mark: | :heavy_check_mark: |
