@@ -1,3 +1,6 @@
 | Endpoint        | 6.4 | 7.4 |
-| ------------- |:-------------:| -----:|
-| api_search | :heavy_check_mark: | :x: |
+|---|:---:|---:|
+| api/components/search_projects | :heavy_check_mark: | :x: |
+
+* :heavy_check_mark:
+* :x:
