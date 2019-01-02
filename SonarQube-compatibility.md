@@ -11,6 +11,6 @@
 | api/measures/search_history?component | :heavy_check_mark: | :heavy_check_mark: |                    |
 | api/measures/search_history?metrics   | :heavy_check_mark: | :heavy_check_mark: |                    |
 | api/measures/search_history?from      | :heavy_check_mark: | :heavy_check_mark: |                    |
-| api/users/search | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |                    |
+| api/users/search                      | :heavy_check_mark: | :heavy_check_mark: |                    |
 | dashboard                             | :heavy_check_mark: | :heavy_check_mark: |                    |
 | project/issues                        | :heavy_check_mark: | :heavy_check_mark: |                    |
