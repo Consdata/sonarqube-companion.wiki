@@ -1,6 +1,16 @@
-| Endpoint        | 6.4 | 7.4 |
+| Endpoint        | 6.4 | 7.4 | comments |
 |---|---|---|
-| api/components/search_projects | :heavy_check_mark: | :x: |
-
-* :heavy_check_mark:
-* :x:
+| api/components/search_projects | :heavy_check_mark: | :heavy_check_mark: | internal :warning: |
+| api/issues/search | :heavy_check_mark: | :heavy_check_mark: |
+| api/issues/search?componentKeys | :heavy_check_mark: | :heavy_check_mark: |
+| api/issues/search?authors | :heavy_check_mark: | :heavy_check_mark: |
+| api/issues/search?createdAfter | :heavy_check_mark: | :heavy_check_mark: |
+| api/issues/search?resolved | :heavy_check_mark: | :heavy_check_mark: |
+| api/issues/search?facet=severities | :heavy_check_mark: | :heavy_check_mark: |
+| api/measures/search_history | :heavy_check_mark: | :heavy_check_mark: |
+| api/measures/search_history?component | :heavy_check_mark: | :heavy_check_mark: |
+| api/measures/search_history?metrics | :heavy_check_mark: | :heavy_check_mark: |
+| api/measures/search_history?from | :heavy_check_mark: | :heavy_check_mark: |
+| api/users/search | :heavy_check_mark: | :heavy_check_mark: |
+| dashboard | :heavy_check_mark: | :heavy_check_mark: |
+| project/issues | :heavy_check_mark: | :heavy_check_mark: |
