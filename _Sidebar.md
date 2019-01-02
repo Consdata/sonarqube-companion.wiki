@@ -11,3 +11,5 @@
   * [RankingWidget](https://github.com/Consdata/sonarqube-companion/wiki/Widgets#RankingWidget)
 * Advanced
   * Users statistics
+* Maintenance
+  * [SonarQube compatibility](https://github.com/Consdata/sonarqube-companion/wiki/SonarQube-compatibility)
